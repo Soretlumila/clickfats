@@ -1,0 +1,72 @@
+
+#bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -5;
+    overflow: hidden;
+    pointer-events: none;
+}
+#bg-video iframe {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 120vw;
+    height: 67.5vw;
+    min-width: 100vw;
+    min-height: 100vh;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    border: none;
+}
+body {
+      background-image: url(voidzone.png);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+
+
+#clickmj{
+  width: 30%;
+  height: 50%;
+  margin: auto;
+  background-color: rgba(109, 8, 112, 0.315);
+    border-radius: 10px;
+    padding: 20px;
+        margin-top: 300px;
+        text-align: center; 
+}
+h1,p {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+
+
+#startBtn{
+    display: block;
+    margin: 10px auto; 
+}
+#clickBtn{
+    width: 40%;
+    display: block;
+    margin: 10px auto; 
+    padding: 40px;
+}
+.imgplanete{
+    position: absolute;
+    border-radius: 50%;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+.imgplanete img {
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+}
